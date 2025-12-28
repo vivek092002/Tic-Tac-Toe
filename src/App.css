@@ -1,0 +1,123 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #37353E);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.game {
+  background: #44444E;
+  padding: 24px 32px;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  display: flex;
+  gap: 32px;
+}
+
+.game-board {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.status {
+  margin-bottom: 16px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #D3DAD9;
+}
+
+.board-row {
+  display: flex;
+}
+
+/* Square button */
+.square {
+  width: 70px;
+  height: 70px;
+  margin: 6px;
+  font-size: 32px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 12px;
+  border: none;
+  background: #715A5A;
+  color: #D3DAD9;
+  transition: all 0.2s ease;
+}
+
+.square:hover {
+  background: #dee2e6;
+  color: #25252a;
+  transform: scale(1.05);
+}
+
+.square:active {
+  transform: scale(0.95);
+}
+
+/* Game history */
+.game-info {
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.game-info ol {
+  padding-left: 0;
+  list-style: none;
+}
+
+.game-info li {
+  margin-bottom: 8px;
+}
+
+/* History buttons */
+.game-info button {
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: #715A5A;
+  color: white;
+  font-size: 14px;
+  transition: backgound 0.2s ease;
+}
+
+.game-info button:hover {
+  background: #25252a;
+}
+
+/* Scrollbar styling (optional) */
+.game-info::-webkit-scrollbar {
+  width: 6px;
+}
+
+.game-info::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 6px;
+}
+
+.restart-btn {
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: #715A5A;
+  color: white;
+  font-size: 14px;
+  transition: backgound 0.2s ease;
+}
+
+.restart-btn button:hover {
+  background: #25252a;
+}
